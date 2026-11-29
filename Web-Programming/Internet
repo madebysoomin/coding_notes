@@ -1,0 +1,25 @@
+IP: address (can be addressed to computers, routers(공유기인데 기업에서 쓰는 건 한국어로도 라우터라고도 함), and servers)
+IPv4: a form of IP but since there are too many computers people started using IPv6 too
+IPv4 and IPv6 can both be addressed to one computer (just like a person can have multiple phone numbers computers can have multiple ips)
+
+DNS: it's like a yellow page. when you write a domain name, DNS finds the right IP address for it
+(short for Domain Naming System)
+DHCP: it gives you the ip address
+(short for dynamic host configuration protocal)
+ip는 한 컴퓨터 고유의 것이 아니고 고정된 게 아님. 접속된 네트워크에 따라 바뀌는 것
+
+HTTP(Hypertext Transfer Protocal): it's like a language or a format. if you write in in front of a webpage,
+you're saying "by the way I'm using HTTP, so answer in HTTP"
+
+status codes
+200 means success
+301: moved permanently
+302: found, page is at a new location temporarily
+401: unauthorized
+403: forbidden
+404: not found
+500: internet server error
+
+F12: developer tool
+
+
