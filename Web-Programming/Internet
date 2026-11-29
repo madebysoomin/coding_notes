@@ -20,6 +20,6 @@ status codes
 404: not found
 500: internet server error
 
-F12: developer tool
+F12 or command+option+i: developer tool
 
 
