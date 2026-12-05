@@ -1,0 +1,6 @@
+git status
+git add .         choose what to change
+git commit -m ""  record this version and write memo in the ""
+git push          upload to git hub
+
+**remember to make sure passwords or personal information isn't on the code!!**
